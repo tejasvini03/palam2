@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Palm Tree / पाम वृक्ष - Complete Guide</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --accent-color: #7b1fa2;
+      --background-color: #7BC784;
+      --text-color: #3CAB49;
+      --heading-color: #1A5220;
+    }
+
+    body {
+      background-color: var(--background-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    .slider {
+      width: 90%;
+      max-width: 760px;
+      height: 420px;
+      position: relative;
+      margin: 22px auto;
+      overflow: hidden;
+      border-radius: 14px;
+      box-shadow: 0 0 18px rgba(0,0,0,0.25);
+      background: #fff;
+    }
+
+    .slides {
+      width: 400%;
+      height: 100%;
+      display: flex;
+      transition: transform 0.6s ease;
+    }
+
+    .slide { width: 25%; flex-shrink: 0; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; }
+
+    input[type="radio"] { display: none; }
+
+    .navigation-manual {
+      position: absolute; bottom: 18px; width: 100%;
+      display: flex; justify-content: center; gap: 10px; z-index: 10;
+    }
+
+    .manual-btn {
+      width: 12px; height: 12px;
+      border: 2px solid #fff; border-radius: 50%;
+      cursor: pointer; transition: background 0.3s ease;
+      background: rgba(255,255,255,0.4);
+    }
+    .manual-btn:hover { background: #fff; }
+
+    #radio1:checked ~ .slides { transform: translateX(0); }
+    #radio2:checked ~ .slides { transform: translateX(-25%); }
+    #radio3:checked ~ .slides { transform: translateX(-50%); }
+    #radio4:checked ~ .slides { transform: translateX(-75%); }
+
+    #radio1:checked ~ .navigation-manual .manual-btn:nth-child(1),
+    #radio2:checked ~ .navigation-manual .manual-btn:nth-child(2),
+    #radio3:checked ~ .navigation-manual .manual-btn:nth-child(3),
+    #radio4:checked ~ .navigation-manual .manual-btn:nth-child(4) {
+      background: #fff;
+    }
+
+    h1, h2 {
+      font-family: 'Merriweather', serif;
+      color: var(--heading-color);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    header {
+      background: linear-gradient(90deg, #81D481 0%, #53B553 100%);
+      color: white;
+      padding: 2.2rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    header h1 { font-size: 2.4rem; margin-bottom: 0.35rem; }
+
+    main { max-width: 980px; margin: 2rem auto; padding: 0 1rem; }
+
+    section {
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 8px 16px rgba(123, 31, 162, 0.2);
+      padding: 1.8rem 2rem;
+      margin-bottom: 2.4rem;
+      transition: transform 0.5s ease, opacity 0.6s ease;
+      opacity: 0; transform: translateY(20px);
+    }
+    section.slide-in-left { opacity: 1; transform: translateY(0); }
+
+    h2 {
+      border-bottom: 3px solid var(--accent-color);
+      padding-bottom: 0.35rem; margin-bottom: 1.2rem;
+    }
+
+    ul { list-style-type: disc; margin-left: 1.5rem; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .gallery img {
+      width: 100%; height: 260px; object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(123, 31, 162, 0.25);
+      transition: transform 0.25s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover { transform: scale(1.04); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Palm Tree (Arecaceae) | पाम वृक्ष</h1>
+    <p>Ornamental • Shade • Economic Importance</p>
+
+    <div class="slider">
+      <input type="radio" name="radio-btn" id="radio1" checked>
+      <input type="radio" name="radio-btn" id="radio2">
+      <input type="radio" name="radio-btn" id="radio3">
+      <input type="radio" name="radio-btn" id="radio4">
+
+      <div class="slides">
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/8d/fb/74/8dfb749fa9139f24cc37cdb76db77b7f.jpg" alt="Coconut Palm Tree full view">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/d9/bd/c4/d9bdc40ecc8a564316d7dc80faf57060.jpg" alt="Palm tree leaves">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/46/40/45/46404585332dcb410e964e1968822583.jpg"alt="Palm tree flowers">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/c3/76/cd/c376cdd057a566b59f99e68415bd37ef.jpg" alt="Coconuts on Palm tree">
+        </div>
+      </div>
+
+      <div class="navigation-manual">
+        <label for="radio1" class="manual-btn"></label>
+        <label for="radio2" class="manual-btn"></label>
+        <label for="radio3" class="manual-btn"></label>
+        <label for="radio4" class="manual-btn"></label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Palm / पाम वृक्ष</h2>
+      <dl>
+        <dt>Scientific Family:</dt>
+        <dd>Arecaceae (Palm family)</dd>
+
+        <dt>Popular Species:</dt>
+        <dd>Coconut Palm (Cocos nucifera), Areca Palm, Date Palm</dd>
+
+        <dt>Height:</dt>
+        <dd>10–30 m depending on species</dd>
+
+        <dt>Common Uses:</dt>
+        <dd>Coconut, dates, arecanut, ornamental landscaping</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Introduction / परिचय</h2>
+      <p>
+        Palm trees are iconic tropical plants widely cultivated for their beauty and economic value. The Coconut Palm (<em>Cocos nucifera</em>) is especially significant for its fruit, oil, and coir fiber. Palms are often planted along beaches, gardens, and roads for shade and ornamental appeal.
+      </p>
+      <hr>
+      <p>
+        पाम वृक्ष उष्णकटिबंधीय प्रदेशातील प्रसिद्ध व उपयुक्त वृक्ष आहे. नारळ (<em>Cocos nucifera</em>) हा त्यातील सर्वात महत्त्वाचा प्रकार असून त्याचे फळ, तेल व नारळाचा करवंटा उपयुक्त ठरतो. पाम वृक्ष बीच, बागा व रस्त्यांच्या कडेने सावली व शोभेसाठी लावले जातात.
+      </p>
+    </section>
+
+    <section>
+      <h2>Botanical Characteristics / वनस्पतीशास्त्रीय वैशिष्ट्ये</h2>
+      <ul>
+        <li>Slender unbranched trunk topped with a crown of large leaves.</li>
+        <li>Leaves are pinnate (feather-shaped) or palmate (fan-shaped).</li>
+        <li>Produces clusters of flowers and fruits (coconuts, dates, betel nuts).</li>
+        <li>Adapted to sandy coastal soils and humid climates.</li>
+        <li>Evergreen and long-living (60–80 years for coconut palms).</li>
+      </ul>
+      <hr>
+      <ul>
+        <li>लांबसर खोड व वरती मोठ्या पानांचा मुकुट.</li>
+        <li>पाने पिसासारखी (पिन्नेट) किंवा पंख्यासारखी (पामेट).</li>
+        <li>फुले व फळे घोसात येतात (नारळ, खजूर, सुपारी).</li>
+        <li>वालुकामय किनारी माती व दमट हवामानात उत्तम वाढ.</li>
+        <li>सदापर्णी व दीर्घायुषी वृक्ष (नारळ वृक्ष ६०–८० वर्षे).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Uses & Importance / उपयोग आणि महत्त्व</h2>
+      <ul>
+        <li><strong>Coconut:</strong> Fruit provides food, drink, oil, and fiber.</li>
+        <li><strong>Date Palm:</strong> Dates are a staple fruit in arid regions.</li>
+        <li><strong>Areca Palm:</strong> Source of betel nut (supari).</li>
+        <li><strong>Ornamental:</strong> Popular in gardens, parks, and resorts.</li>
+        <li><strong>Timber & Leaves:</strong> Used for huts, mats, and handicrafts.</li>
+      </ul>
+      <hr>
+      <ul>
+        <li><strong>नारळ:</strong> फळ, पाणी, तेल व करवंटा उपयुक्त.</li>
+        <li><strong>खजूर:</strong> रुक्ष भागात प्रमुख फळ.</li>
+        <li><strong>सुपारी:</strong> सुपारी उत्पादनासाठी.</li>
+        <li><strong>शोभेचे:</strong> बाग, उद्याने व रिसॉर्टमध्ये लागवड.</li>
+        <li><strong>लाकूड व पाने:</strong> झोपड्या, चटया व हस्तकलेसाठी वापर.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Photo Gallery / छायाचित्रे</h2>
+      <div class="gallery">
+        <img src="https://i.pinimg.com/736x/22/ab/87/22ab87331e7bd5fe7610dbec61b0b984.jpg" alt="Palm tree" loading="lazy" />
+        <img src="https://i.pinimg.com/1200x/ff/5e/c5/ff5ec5284b62d2a2d742efd811cede1b.jpg" alt="Palm leaves" loading="lazy" />
+        <img src="https://i.pinimg.com/736x/f3/a6/50/f3a65049de514716fff76d53e44bd939.jpg" alt="Palm flowers" loading="lazy" />
+        <img src="https://i.pinimg.com/736x/9c/61/88/9c61883dfba6df839f1249584b9e6346.jpg" alt="Coconuts" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const sections = document.querySelectorAll('section');
+    function checkSlide() {
+      const triggerBottom = window.innerHeight * 0.88;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) section.classList.add('slide-in-left');
+      });
+    }
+    window.addEventListener('scroll', checkSlide);
+    window.addEventListener('load', checkSlide);
+
+    let currentSlide = 1;
+    const totalSlides = 4;
+    const slideInterval = 3000;
+    function autoSlide() {
+      setInterval(() => {
+        currentSlide = (currentSlide % totalSlides) + 1;
+        const radio = document.getElementById(`radio${currentSlide}`);
+        if (radio) radio.checked = true;
+      }, slideInterval);
+    }
+    window.addEventListener('load', autoSlide);
+  </script>
+</body>
+</html>
